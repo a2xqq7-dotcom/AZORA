@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic is the default language. To add English later: create values-en/strings.xml with the same keys. -->
+<resources>
+    <string name="app_name">AZORA</string>
+    <string name="splash_tagline">مراقب الإنترنت والبطارية</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_data">الإنترنت</string>
+    <string name="nav_battery">البطارية</string>
+    <string name="nav_apps">التطبيقات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="cd_refresh">تحديث البيانات</string>
+    <string name="cd_info">معلومات التطبيق</string>
+    <string name="cd_back">رجوع</string>
+    <string name="close">إغلاق</string>
+    <string name="ok">حفظ</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- Permission -->
+    <string name="perm_title">مطلوب إذن الوصول إلى بيانات الاستخدام</string>
+    <string name="perm_text">لعرض استهلاك كل تطبيق يحتاج AZORA إلى إذن «الوصول إلى بيانات الاستخدام» من إعدادات Android. تبقى البيانات على هاتفك فقط ولا تُرسل لأي جهة.</string>
+    <string name="perm_button">منح الإذن</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">لوحة المراقبة</string>
+    <string name="home_data_today">إنترنت اليوم</string>
+    <string name="home_battery">البطارية</string>
+    <string name="home_daily_limit">الحد اليومي</string>
+    <string name="home_no_limit">غير محدد</string>
+    <string name="home_used">المستهلك: %1$s</string>
+    <string name="home_scope_mobile">بيانات الهاتف فقط</string>
+    <string name="home_scope_both">بيانات الهاتف + Wi-Fi</string>
+    <string name="home_status_ok">ضمن الحد</string>
+    <string name="home_status_warn">اقتربت من الحد</string>
+    <string name="home_status_over">تجاوزت الحد</string>
+    <string name="home_apps_with_data">تطبيقات استهلكت بيانات اليوم</string>
+    <string name="home_apps_in_use">تطبيقات استُخدمت اليوم</string>
+    <string name="home_apps_note">وفق البيانات التي يتيحها Android</string>
+    <string name="home_chart_title">آخر 7 أيام</string>
+    <string name="legend_mobile">بيانات الهاتف</string>
+    <string name="legend_wifi">Wi-Fi</string>
+    <string name="alert_heavy_title">تطبيق مرتفع الاستهلاك</string>
+    <string name="alert_heavy_text">%1$s استهلك %2$s من بيانات الهاتف اليوم (%3$d٪ من الإجمالي)</string>
+
+    <!-- Data -->
+    <string name="data_title">مراقبة الإنترنت</string>
+    <string name="period_today">اليوم</string>
+    <string name="period_week">الأسبوع</string>
+    <string name="period_month">الشهر</string>
+    <string name="sort_label">ترتيب حسب</string>
+    <string name="sort_total">الإجمالي</string>
+    <string name="sort_mobile">الهاتف</string>
+    <string name="sort_wifi">Wi-Fi</string>
+    <string name="sort_desc">الأكثر استهلاكاً أولاً</string>
+    <string name="sort_asc">الأقل استهلاكاً أولاً</string>
+    <string name="data_total">الإجمالي</string>
+    <string name="data_other">خدمات النظام وتطبيقات غير ظاهرة: %1$s</string>
+    <string name="data_empty">لا توجد تطبيقات استهلكت بيانات في هذه الفترة.</string>
+    <string name="data_note">ملاحظات: يسجّل Android الاستهلاك على فترات تقارب الساعة، فقد تختلف الأرقام قليلاً عن عدّاد مزوّد الخدمة. على بعض الأجهزة لا يحتفظ النظام بسجل طويل، فقد تظهر نتائج الأسبوع والشهر ناقصة. الخدمات المشتركة للنظام تُجمع في بند واحد ولا تظهر كتطبيقات مستقلة.</string>
+    <string name="row_today">اليوم</string>
+    <string name="row_week">7 أيام</string>
+    <string name="row_month">30 يوماً</string>
+
+    <!-- Battery -->
+    <string name="bat_title">مراقبة البطارية</string>
+    <string name="bat_charging">قيد الشحن</string>
+    <string name="bat_discharging">تعمل على البطارية</string>
+    <string name="bat_full">ممتلئة</string>
+    <string name="bat_not_charging">متصلة ولا تُشحن</string>
+    <string name="bat_unknown">غير معروفة</string>
+    <string name="plug_ac">شاحن كهربائي</string>
+    <string name="plug_usb">منفذ USB</string>
+    <string name="plug_wireless">شحن لاسلكي</string>
+    <string name="bat_health">صحة البطارية</string>
+    <string name="bat_temp">الحرارة</string>
+    <string name="bat_voltage">الجهد</string>
+    <string name="bat_tech">التقنية</string>
+    <string name="bat_current">التيار الحالي</string>
+    <string name="bat_saver">توفير الطاقة</string>
+    <string name="bat_on">مفعّل</string>
+    <string name="bat_off">متوقف</string>
+    <string name="bat_unavailable">غير متاح</string>
+    <string name="health_good">جيدة</string>
+    <string name="health_overheat">حرارة مرتفعة</string>
+    <string name="health_dead">تالفة</string>
+    <string name="health_overvoltage">جهد زائد</string>
+    <string name="health_cold">باردة</string>
+    <string name="health_failure">عطل</string>
+    <string name="health_unknown">غير معروفة</string>
+    <string name="bat_notice_title">عن استهلاك البطارية لكل تطبيق</string>
+    <string name="bat_notice_text">لا يوفّر Android لتطبيق عادي واجهة رسمية لمعرفة نسبة البطارية التي استهلكها كل تطبيق، ولذلك لا يعرض AZORA أرقاماً مخترعة. أقرب مؤشر متاح هو مدة استخدام التطبيق على الشاشة اليوم، وهو مؤشر تقريبي وليس استهلاكاً فعلياً. للأرقام الدقيقة افتح شاشة البطارية في إعدادات النظام.</string>
+    <string name="bat_open_system">فتح استهلاك البطارية في النظام</string>
+    <string name="bat_top_title">الأكثر استخداماً اليوم (مدة الشاشة)</string>
+    <string name="bat_top_empty">لا توجد بيانات استخدام بعد.</string>
+    <string name="bat_tips_title">نصائح لتقليل استهلاك البطارية</string>
+    <string name="tip_1">قلّل سطوع الشاشة أو فعّل السطوع التلقائي.</string>
+    <string name="tip_2">فعّل الوضع الداكن إذا كانت شاشتك من نوع OLED.</string>
+    <string name="tip_3">قيّد نشاط الخلفية للتطبيقات الثقيلة من إعدادات التطبيق.</string>
+    <string name="tip_4">أوقف GPS والبلوتوث وWi-Fi عندما لا تحتاجها.</string>
+    <string name="tip_5">قلّل مهلة إطفاء الشاشة.</string>
+    <string name="tip_6">أغلق التطبيقات التي لا تستخدمها بدلاً من تركها تعمل.</string>
+    <string name="tip_7">استخدم وضع توفير الطاقة عند انخفاض الشحن.</string>
+    <string name="dur_hm">%1$d س %2$d د</string>
+    <string name="dur_m">%1$d د</string>
+
+    <!-- Apps -->
+    <string name="apps_title">التطبيقات</string>
+    <string name="apps_search_hint">ابحث عن تطبيق</string>
+    <string name="apps_manage">إدارة التطبيق</string>
+    <string name="apps_info_title">كيف أوقف تطبيقاً؟</string>
+    <string name="apps_info_text">اضغط «إدارة التطبيق» لفتح صفحة معلومات التطبيق في إعدادات Android، ثم اختر «فرض الإيقاف» بنفسك. لا يستطيع AZORA إيقاف التطبيقات الأخرى بنفسه، وهذا من حماية Android.</string>
+    <string name="apps_today_data">بيانات اليوم: %1$s</string>
+    <string name="apps_today_screen">الشاشة: %1$s</string>
+    <string name="apps_count">%1$d تطبيق</string>
+    <string name="apps_empty">لا توجد نتائج.</string>
+    <string name="apps_open_failed">تعذّر فتح إعدادات التطبيق.</string>
+
+    <!-- Settings -->
+    <string name="set_title">الإعدادات</string>
+    <string name="set_appearance">المظهر</string>
+    <string name="theme_system">تلقائي</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="set_limit_title">الحد اليومي للإنترنت</string>
+    <string name="limit_none">بدون حد</string>
+    <string name="limit_custom">حد مخصص</string>
+    <string name="limit_custom_current">مخصص: %1$s</string>
+    <string name="limit_include_wifi">احتساب Wi-Fi ضمن الحد</string>
+    <string name="limit_include_wifi_sub">افتراضياً يُحتسب استهلاك بيانات الهاتف فقط.</string>
+    <string name="limit_dialog_title">حد مخصص</string>
+    <string name="limit_dialog_hint">الكمية</string>
+    <string name="limit_dialog_error">أدخل رقماً صحيحاً أكبر من صفر.</string>
+    <string name="unit_mb">MB</string>
+    <string name="unit_gb">GB</string>
+    <string name="limit_note">ملاحظة مهمة: لا يسمح Android لتطبيق عادي بقطع الإنترنت تلقائياً عند بلوغ الحد، لذلك يعمل AZORA للمراقبة والتنبيه فقط. لفرض حد فعلي استخدم «تحذير البيانات والحد» في إعدادات Android ← استخدام البيانات.</string>
+    <string name="limit_open_system">فتح إعدادات استخدام البيانات</string>
+    <string name="set_alerts_title">التنبيهات</string>
+    <string name="alerts_enable">تفعيل التنبيهات</string>
+    <string name="alerts_enable_sub">تنبيه عند 50٪ و80٪ و90٪ و100٪ من الحد، حتى والتطبيق مغلق.</string>
+    <string name="alerts_heavy">تنبيه التطبيقات الثقيلة</string>
+    <string name="alerts_heavy_sub">عندما يستهلك تطبيق نسبة كبيرة من بيانات الهاتف اليوم.</string>
+    <string name="alerts_background_note">تُفحص الأرقام في الخلفية كل 15 دقيقة تقريباً (أقل مدة يسمح بها Android للمهام الدورية)، وقد يتأخر الفحص على بعض الأجهزة بسبب توفير البطارية.</string>
+    <string name="alerts_perm_missing">إشعارات AZORA متوقفة في النظام.</string>
+    <string name="alerts_perm_button">فتح إعدادات الإشعارات</string>
+    <string name="set_access_title">الوصول إلى بيانات الاستخدام</string>
+    <string name="access_granted">مفعّل</string>
+    <string name="access_missing">غير مفعّل</string>
+    <string name="access_open">فتح الإعدادات</string>
+    <string name="set_about">عن التطبيق</string>
+
+    <!-- About / Info -->
+    <string name="about_title">حول AZORA</string>
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_desc">AZORA تطبيق أصلي لمراقبة استهلاك الإنترنت والبطارية، مع تنبيهات الحد اليومي وإدارة التطبيقات عبر إعدادات Android الرسمية.</string>
+    <string name="about_privacy_title">الخصوصية والصلاحيات</string>
+    <string name="about_privacy_1">كل البيانات تُعالج وتُحفظ على هاتفك فقط، ولا يُرسل شيء إلى أي خادم.</string>
+    <string name="about_privacy_2">التطبيق لا يطلب صلاحية الإنترنت إطلاقاً.</string>
+    <string name="about_privacy_3">إذن الوصول لبيانات الاستخدام: لقراءة إحصائيات الشبكة ومدة استخدام التطبيقات.</string>
+    <string name="about_privacy_4">إذن الإشعارات: لإرسال تنبيهات الحد اليومي.</string>
+    <string name="about_dev_title">المطوّر</string>
+    <string name="info_title">معلومات التطبيق</string>
+
+    <!-- Notifications -->
+    <string name="channel_name">تنبيهات AZORA</string>
+    <string name="notif_limit_title">تنبيه الإنترنت: %1$d٪ من الحد اليومي</string>
+    <string name="notif_limit_text">استهلكت %1$s من أصل %2$s اليوم.</string>
+    <string name="notif_limit_over_title">تم بلوغ الحد اليومي للإنترنت</string>
+    <string name="notif_limit_over_text">استهلاكك اليوم %1$s والحد المحدد %2$s. AZORA لا يستطيع قطع الإنترنت تلقائياً.</string>
+    <string name="notif_heavy_title">تطبيق مرتفع الاستهلاك</string>
+    <string name="notif_heavy_text">%1$s استهلك %2$s من بيانات الهاتف اليوم.</string>
+</resources>
