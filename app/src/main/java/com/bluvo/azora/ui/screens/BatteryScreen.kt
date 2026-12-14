@@ -50,6 +50,7 @@ import com.bluvo.azora.ui.components.appear
 import com.bluvo.azora.ui.components.durationText
 import com.bluvo.azora.ui.theme.Azora
 import java.util.Locale
+import android.provider.Settings
 
 @StringRes
 private fun statusRes(s: Int) = when (s) {
@@ -151,7 +152,7 @@ fun BatteryScreen(vm: MainViewModel) {
                 Spacer(Modifier.height(12.dp))
                 GlassButton(stringResource(R.string.bat_open_system), {
                     try {
-                        ctx.startActivity(Intent(Settings.ACTION_POWER_USAGE_SUMMARY).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+                        ctx.startActivity(Intent(Intent.ACTION_POWER_USAGE_SUMMARY).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
                     } catch (_: Exception) {}
                 })
             }

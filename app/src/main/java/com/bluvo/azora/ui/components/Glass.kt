@@ -76,6 +76,7 @@ import com.bluvo.azora.ui.theme.Azora
 import kotlinx.coroutines.delay
 import java.util.Locale
 import java.time.format.TextStyle as JTextStyle
+import androidx.compose.animation.core.animateFloat
 
 /** Soft entrance animation (fade + rise), staggered by index. */
 fun Modifier.appear(index: Int = 0): Modifier = composed {
