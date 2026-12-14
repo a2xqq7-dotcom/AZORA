@@ -101,7 +101,7 @@ fun SettingsScreen(vm: MainViewModel, onOpenAbout: () -> Unit) {
                     Chip(stringResource(R.string.limit_none), limit <= 0L) { vm.setLimit(0L) }
                 }
                 Spacer(Modifier.height(14.dp))
-                SwitchRow(stringResource(R.string.limit_include_wifi), stringResource(R.string.limit_include_wifi_sub), vm.includeWifi) { vm.setIncludeWifi(it) }
+                SwitchRow(stringResource(R.string.limit_include_wifi), stringResource(R.string.limit_include_wifi_sub), vm.includeWifi) { vm.updateIncludeWifi(it) }
                 Spacer(Modifier.height(10.dp))
                 Text(stringResource(R.string.limit_note), color = c.textDim, fontSize = 12.sp, lineHeight = 19.sp)
                 Spacer(Modifier.height(12.dp))
@@ -115,7 +115,7 @@ fun SettingsScreen(vm: MainViewModel, onOpenAbout: () -> Unit) {
                 Spacer(Modifier.height(10.dp))
                 SwitchRow(stringResource(R.string.alerts_enable), stringResource(R.string.alerts_enable_sub), vm.alertsEnabled) { vm.setAlerts(it) }
                 Spacer(Modifier.height(10.dp))
-                SwitchRow(stringResource(R.string.alerts_heavy), stringResource(R.string.alerts_heavy_sub), vm.heavyAlerts) { vm.setHeavyAlerts(it) }
+                SwitchRow(stringResource(R.string.alerts_heavy), stringResource(R.string.alerts_heavy_sub), vm.heavyAlerts) { vm.updateHeavyAlerts(it) }
                 Spacer(Modifier.height(10.dp))
                 Text(stringResource(R.string.alerts_background_note), color = c.textDim, fontSize = 12.sp, lineHeight = 19.sp)
                 if (!notifEnabled) {

@@ -61,13 +61,13 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         recheck()
     }
 
-    fun setIncludeWifi(v: Boolean) {
+    fun updateIncludeWifi(v: Boolean) {
         prefs.includeWifi = v; includeWifi = v
         prefs.notifyLevel = 0
         recheck()
     }
 
     fun setAlerts(v: Boolean) { prefs.alertsEnabled = v; alertsEnabled = v }
-    fun setHeavyAlerts(v: Boolean) { prefs.heavyAlerts = v; heavyAlerts = v }
+    fun updateHeavyAlerts(v: Boolean) { prefs.heavyAlerts = v; heavyAlerts = v }
     fun setTheme(mode: Int) { prefs.themeMode = mode; themeMode = mode }
 }
