@@ -50,7 +50,6 @@ import com.bluvo.azora.ui.components.appear
 import com.bluvo.azora.ui.components.durationText
 import com.bluvo.azora.ui.theme.Azora
 import java.util.Locale
-import android.provider.Settings
 
 @StringRes
 private fun statusRes(s: Int) = when (s) {
